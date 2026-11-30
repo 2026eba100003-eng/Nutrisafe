@@ -1,0 +1,6 @@
+1streamlit>=1.40.0
+google-genai>=1.0.0
+pydantic>=2.7.0
+pillow>=10.3.0
+gTTS>=2.5.1
+pytest>=8.0.0
